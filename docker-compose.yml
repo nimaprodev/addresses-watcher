@@ -1,0 +1,20 @@
+
+# docker-compose.yml
+version: "3.9"
+services:
+  usdt-watcher:
+    build: .
+    container_name: usdt-watcher
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Override default 30 seconds if you want
+      WATCH_INTERVAL: "30"
+    volumes:
+      # Mount addresses and optional .env
+      - ./addresses.yaml:/app/addresses.yaml:ro
+      - ./.env:/app/.env:ro
+    # Optional: set a timezone inside the container
+    # environment:
+    #   - TZ=UTC

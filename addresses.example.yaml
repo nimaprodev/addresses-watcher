@@ -1,0 +1,8 @@
+
+# addresses.yaml
+ethereum:
+  - "0x0000000000000000000000000000000000000000"
+bsc: []
+polygon: []
+tron:
+  - "TXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
